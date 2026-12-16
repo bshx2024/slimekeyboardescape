@@ -1,6 +1,9 @@
 # Local secrets and environment variables
-.env
-.env.local
+.env*
+!.env*.example
+.dev.vars
+*.pem
+*.key
 scripts/config.ps1
 
 # System / OS files
